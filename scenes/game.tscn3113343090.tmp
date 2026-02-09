@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://ewgdivcu4pux"]
+
+[ext_resource type="PackedScene" uid="uid://fjas40r42eqw" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="2_2pj4n"]
+
+[node name="Game" type="Node2D"]
+position = Vector2(1136, 852)
+
+[node name="Player" parent="." instance=ExtResource("1_uwrxv")]
+position = Vector2(281, 249)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(290, 189)
+scale = Vector2(3.205476, 3.279801)
+
+[node name="HUD" parent="." instance=ExtResource("2_2pj4n")]
